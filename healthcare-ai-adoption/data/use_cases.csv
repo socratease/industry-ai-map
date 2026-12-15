@@ -1,0 +1,13 @@
+Use case,Side,Description,Collection status
+Member virtual assistant,Payer,"Member-facing chat assistant in the app or portal for benefits, claims, costs and finding care",v1 collected
+Member service agent assist,Payer,"AI copilot for call center reps: answers, summaries, guidance",v1 collected
+Member voice agent,Payer,AI voice agent or conversational IVR answering member calls,Started
+Ambient scribe: clinicians,Provider,Listens to the visit and drafts the clinician's note,v1 collected
+Ambient scribe: nursing,Provider,Ambient documentation for bedside nursing,v1 collected
+Patient-facing assistant (provider),Provider,Patient chat in the portal that answers from the patient's record,Started
+Prior authorization,Both,Automating PA submission (provider) and review (payer),Started
+Claims and payment integrity,Payer,"Claims adjudication, fraud/waste/abuse, payment accuracy",Not started
+Care management and risk stratification,Payer,Identifying members for outreach; care manager copilots,Started
+Revenue cycle and coding,Provider,"Autonomous coding, denials and appeals",Not started
+Inbox and message drafting,Provider,Drafting replies to patient portal messages,Not started
+Imaging and diagnostics,Provider,"FDA-cleared AI devices: radiology, cardiology, etc.",Not started
