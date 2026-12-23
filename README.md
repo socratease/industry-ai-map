@@ -8,7 +8,7 @@ Each slice of the map lives in its own folder, with its own data and a README co
 
 | Folder | What it covers | Status |
 | --- | --- | --- |
-| [`healthcare-ai-adoption/`](healthcare-ai-adoption/) | AI deployments across U.S. payers and providers, by use case: member virtual assistants, ambient scribes, prior authorization and more. Includes a BCBS plan sweep. | v1, collected 2026-12-08: 63 adoption records, 12 use cases, 32 BCBS plans |
+| [`healthcare-ai-adoption/`](healthcare-ai-adoption/) | AI deployments across U.S. payers and providers, by use case: member virtual assistants, ambient scribes, prior authorization and more. Includes a BCBS plan sweep. | v1, collected 2026-12-08, corrected 2026-12-23: 64 adoption records, 12 use cases, 32 BCBS plans |
 
 ## Conventions
 

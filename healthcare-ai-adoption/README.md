@@ -4,7 +4,7 @@ A dataset of where AI is actually deployed across U.S. healthcare: which payers 
 
 The guiding question is practical: *who is using what, for what, and is it real?* For example, which payers have member-facing virtual assistants and what those assistants can answer, or which health systems use ambient scribes and from which vendor.
 
-**Status:** v1. 63 adoption records across 8 use cases, plus a sweep of 32 Blue Cross Blue Shield plans. Collected December 8, 2026.
+**Status:** v1. 64 adoption records across 8 use cases, plus a sweep of 32 Blue Cross Blue Shield plans. Collected December 8, 2026; three records corrected December 23, 2026.
 
 ---
 
@@ -19,7 +19,7 @@ healthcare-ai-adoption/
     blues_coverage.csv   # Plan-by-plan results of the BCBS sweep, including where nothing was found
 ```
 
-### `data/adoptions.csv` (63 rows)
+### `data/adoptions.csv` (64 rows)
 
 The unit of analysis is an **adoption**: one organization using one AI product for one use case. An organization that uses two vendors, or one vendor for two use cases, gets two rows.
 
@@ -62,7 +62,7 @@ This is the taxonomy. It covers use cases with data and ones not yet collected, 
 
 | Use case | Side | Rows | Status |
 | --- | --- | --- | --- |
-| Ambient scribe: clinicians | Provider | 26 | v1 collected |
+| Ambient scribe: clinicians | Provider | 27 | v1 collected |
 | Member virtual assistant | Payer | 12 | v1 collected |
 | Prior authorization | Both | 7 | Started |
 | Member service agent assist | Payer | 6 | v1 collected |
@@ -75,7 +75,7 @@ This is the taxonomy. It covers use cases with data and ones not yet collected, 
 | Inbox and message drafting | Provider | 0 | Not started |
 | Imaging and diagnostics | Provider | 0 | Not started |
 
-Across all rows, stage breaks down as: 26 Production, 17 Rolling out, 12 Scaled, 5 Announced, 3 Pilot. Confidence breaks down as: 21 High, 39 Medium, 3 Low.
+Across all rows, stage breaks down as: 26 Production, 19 Rolling out, 12 Scaled, 5 Announced, 2 Pilot. Confidence breaks down as: 21 High, 40 Medium, 3 Low.
 
 ### `data/blues_coverage.csv` (32 rows)
 
@@ -97,10 +97,10 @@ This file records every BCBS plan checked during the Blues sweep and what was fo
 
 | Location | Role |
 | --- | --- |
-| **This folder (`data/*.csv`)** | A version-controlled snapshot as of 2026-12-08. Use it for analysis, visualization, and tracking changes over time. |
+| **This folder (`data/*.csv`)** | A version-controlled snapshot collected 2026-12-08, corrected 2026-12-23. Use it for analysis, visualization, and tracking changes over time. |
 | **Claude Sheet: "Healthcare AI Adoption Map"** | The working copy where v1 was built. It has the same three tabs (Adoptions, Use cases, Blues coverage), dropdowns for Stage and Confidence, and live COUNTIF formulas on the Use cases tab. It's private to the owner. |
 
-The CSVs and the Sheet match as of this commit. Going forward, pick one as the source of truth (see Recommendations).
+The CSVs and the Sheet matched on December 8, 2026. The Sheet does not have the December 23 corrections (Veterans Affairs, Blue Shield of California, Allegheny Health Network). Going forward, pick one as the source of truth (see Recommendations).
 
 ---
 
