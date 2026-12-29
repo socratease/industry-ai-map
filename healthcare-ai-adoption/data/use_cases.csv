@@ -6,8 +6,9 @@ Ambient scribe: clinicians,Provider,Listens to the visit and drafts the clinicia
 Ambient scribe: nursing,Provider,Ambient documentation for bedside nursing,v1 collected
 Patient-facing assistant (provider),Provider,Patient chat in the portal that answers from the patient's record,Started
 Prior authorization,Both,Automating PA submission (provider) and review (payer),Started
-Claims and payment integrity,Payer,"Claims adjudication, fraud/waste/abuse, payment accuracy",Not started
+Claims and payment integrity,Payer,"Claims adjudication, fraud/waste/abuse, payment accuracy",Started
 Care management and risk stratification,Payer,Identifying members for outreach; care manager copilots,Started
 Revenue cycle and coding,Provider,"Autonomous coding, denials and appeals",Not started
-Inbox and message drafting,Provider,Drafting replies to patient portal messages,Not started
-Imaging and diagnostics,Provider,"FDA-cleared AI devices: radiology, cardiology, etc.",Not started
+Inbox and message drafting,Provider,Drafting replies to patient portal messages,Started
+Imaging and diagnostics,Provider,"FDA-cleared AI devices: radiology, cardiology, etc.",Started
+Clinician and staff assistant,Both,"Internal AI for staff: chart summaries, clinical answers, handoffs, secure chat and document work",Started

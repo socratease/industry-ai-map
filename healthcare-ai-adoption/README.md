@@ -4,7 +4,7 @@ A dataset of where AI is actually deployed across U.S. healthcare: which payers 
 
 The guiding question is practical: *who is using what, for what, and is it real?* For example, which payers have member-facing virtual assistants and what those assistants can answer, or which health systems use ambient scribes and from which vendor.
 
-**Status:** v1. 64 adoption records across 8 use cases, plus a sweep of 32 Blue Cross Blue Shield plans. Collected December 8, 2026; three records corrected December 23, 2026.
+**Status:** v1. 155 adoption records across 12 use cases, a sweep of 32 Blue Cross Blue Shield plans, and coverage lists for the top 50 health systems and top 50 payers. Collected December 8, 2026; three records corrected December 23, 2026; 91 records added December 28, 2026.
 
 ---
 
@@ -17,9 +17,11 @@ healthcare-ai-adoption/
     adoptions.csv        # The core dataset: one row per adoption
     use_cases.csv        # The use-case taxonomy and collection status for each
     blues_coverage.csv   # Plan-by-plan results of the BCBS sweep, including where nothing was found
+    health_systems_coverage.csv  # Top 50 health systems by revenue, and what was found for each
+    payers_coverage.csv  # Top 50 payers by premiums, and what was found for each
 ```
 
-### `data/adoptions.csv` (64 rows)
+### `data/adoptions.csv` (155 rows)
 
 The unit of analysis is an **adoption**: one organization using one AI product for one use case. An organization that uses two vendors, or one vendor for two use cases, gets two rows.
 
@@ -56,26 +58,27 @@ The unit of analysis is an **adoption**: one organization using one AI product f
 | Medium | Trade press (Becker's, Fierce Healthcare, Healthcare Dive, MedCity News, HIT Consultant, etc.), or a vendor's own blog or customer story. |
 | Low | Old, indirect, or vague sources: a third-party case study, a 2017 announcement with unknown current status, or a page that doesn't say whether the tool is AI-driven or generative. |
 
-### `data/use_cases.csv` (12 rows)
+### `data/use_cases.csv` (13 rows)
 
 This is the taxonomy. It covers use cases with data and ones not yet collected, so the gaps are visible.
 
 | Use case | Side | Rows | Status |
 | --- | --- | --- | --- |
-| Ambient scribe: clinicians | Provider | 27 | v1 collected |
-| Member virtual assistant | Payer | 12 | v1 collected |
-| Prior authorization | Both | 7 | Started |
-| Member service agent assist | Payer | 6 | v1 collected |
-| Member voice agent | Payer | 3 | Started |
-| Ambient scribe: nursing | Provider | 3 | v1 collected |
-| Patient-facing assistant (provider) | Provider | 3 | Started |
-| Care management and risk stratification | Payer | 3 | Started |
-| Claims and payment integrity | Payer | 0 | Not started |
+| Ambient scribe: clinicians | Provider | 60 | v1 collected |
+| Clinician and staff assistant | Both | 20 | Started |
+| Care management and risk stratification | Payer | 14 | Started |
+| Member virtual assistant | Payer | 13 | v1 collected |
+| Prior authorization | Both | 11 | Started |
+| Member service agent assist | Payer | 10 | v1 collected |
+| Patient-facing assistant (provider) | Provider | 8 | Started |
+| Ambient scribe: nursing | Provider | 6 | v1 collected |
+| Member voice agent | Payer | 5 | Started |
+| Inbox and message drafting | Provider | 3 | Started |
+| Imaging and diagnostics | Provider | 3 | Started |
+| Claims and payment integrity | Payer | 2 | Started |
 | Revenue cycle and coding | Provider | 0 | Not started |
-| Inbox and message drafting | Provider | 0 | Not started |
-| Imaging and diagnostics | Provider | 0 | Not started |
 
-Across all rows, stage breaks down as: 26 Production, 19 Rolling out, 12 Scaled, 5 Announced, 2 Pilot. Confidence breaks down as: 21 High, 40 Medium, 3 Low.
+Across all rows, stage breaks down as: 63 Production, 38 Rolling out, 19 Announced, 18 Scaled, 17 Pilot. Confidence breaks down as: 39 High, 102 Medium, 14 Low.
 
 ### `data/blues_coverage.csv` (32 rows)
 
@@ -91,22 +94,31 @@ This file records every BCBS plan checked during the Blues sweep and what was fo
 | Not searched | Alabama, Nebraska, North Dakota, Wyoming, Vermont, Rhode Island |
 | Excluded | BlueCross BlueShield of Tennessee (on purpose) |
 
+This sweep was about member assistants. Later finds of other AI at the same plans are in `adoptions.csv` and `payers_coverage.csv`; this file was not updated for them.
+
+### `data/health_systems_coverage.csv` (54 rows) and `data/payers_coverage.csv` (51 rows)
+
+These record what was found for each of the largest health systems and payers, **including null results**, checked December 28, 2026.
+
+- **Health systems** are ranked by annual revenue from [Becker's](https://www.beckershospitalreview.com/finance/81-health-systems-ranked-by-annual-revenue/). That list leaves out Penn Medicine, NewYork-Presbyterian, Ochsner Health and Memorial Hermann, so they were added by hand.
+- **Payers** are ranked by 2025 direct premiums from the [NAIC](https://content.naic.org/sites/default/files/publication-msr-hb-accident-health.pdf), with subsidiaries rolled up and dental, life and disability insurers dropped. Premiums exclude self-funded plans, so payers that mostly run those (such as Cigna) rank low. The file has 51 rows because BlueCross BlueShield of Tennessee is listed as excluded.
+
 ---
 
 ## Where the data lives
 
 | Location | Role |
 | --- | --- |
-| **This folder (`data/*.csv`)** | A version-controlled snapshot collected 2026-12-08, corrected 2026-12-23. Use it for analysis, visualization, and tracking changes over time. |
+| **This folder (`data/*.csv`)** | A version-controlled snapshot collected 2026-12-08, corrected 2026-12-23. The 91 records and two coverage files added 2026-12-28 are here too. Use it for analysis, visualization, and tracking changes over time. |
 | **Claude Sheet: "Healthcare AI Adoption Map"** | The working copy where v1 was built. It has the same three tabs (Adoptions, Use cases, Blues coverage), dropdowns for Stage and Confidence, and live COUNTIF formulas on the Use cases tab. It's private to the owner. |
 
-The CSVs and the Sheet matched on December 8, 2026. The Sheet does not have the December 23 corrections (Veterans Affairs, Blue Shield of California, Allegheny Health Network). Going forward, pick one as the source of truth (see Recommendations).
+The CSVs and the Sheet matched on December 8, 2026. The Sheet does not have the December 23 corrections (Veterans Affairs, Blue Shield of California, Allegheny Health Network) or the December 28 additions. Going forward, pick one as the source of truth (see Recommendations).
 
 ---
 
 ## How the data was collected
 
-**Approach:** targeted web research with an AI assistant (Claude), done in two passes on December 8, 2026.
+**Approach:** targeted web research with an AI assistant (Claude), done in two passes on December 8, 2026 and a third on December 28, 2026.
 
 1. **Pass 1: national baseline for two anchor use cases.**
    - *Payer member virtual assistants:* searched for announcements from the large national insurers (UnitedHealthcare, Elevance, Aetna, Cigna, Humana, Oscar) plus a few Blues plans.
@@ -117,6 +129,11 @@ The CSVs and the Sheet matched on December 8, 2026. The Sheet does not have the 
    - Searched plan by plan (or in small groups of plans) for member-facing AI assistants, generative AI announcements, and AI voice/IVR.
    - Recorded the result for every plan checked in `blues_coverage.csv`, including "None found."
    - Logged incidental findings (prior auth automation, care management AI, agent assist) as rows in their own use cases. That's how prior authorization reached 7 rows before being formally started.
+
+3. **Pass 3: top 50 health systems and payers (December 28, 2026).**
+   - Ranked both groups, found which were missing, and searched each missing one by name. Payers with nothing got a second, deeper look, including AI vendors' customer pages.
+   - Added one use case, "Clinician and staff assistant", for internal AI that fit none of the others.
+   - Details were read from page summaries rather than full pages, so spot-check rows before relying on them. Several payer rows rest on 2019 to 2022 sources and are marked Low.
 
 **Sources used:** organization press releases and newsrooms; organization websites, member pages, and AI-practices notices; vendor press releases, blogs, and customer stories; trade press (Becker's Payer/Hospital Review, Fierce Healthcare, Healthcare Dive, MedCity News, HIT Consultant, TechTarget, Managed Healthcare Executive, Healthcare IT News); peer-reviewed or preprint publications (JAMIA, JMIR Medical Informatics); and AHA market scans.
 
