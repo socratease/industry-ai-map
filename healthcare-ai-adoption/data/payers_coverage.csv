@@ -38,7 +38,7 @@ Rank,Payer,2025 direct premiums ($B),Result,New rows,Notes,Checked
 37,SCAN Health Plan,5.7,New rows found,2,Cresta (production); Member history retrieval (production),2026-12-28
 38,EmblemHealth,5.7,New rows found,1,Rachel (production),2026-12-28
 39,Select Health (Intermountain),5.3,New rows found,1,Listed by NAIC as IHC Inc; matched to Select Health by inference,2026-12-28
-40,"MCS (Medical Card System, Puerto Rico)",5.2,None found,0,Nothing found in English or Spanish searches,2026-12-28
+40,"MCS (Medical Card System, Puerto Rico)",5.2,None found,0,Reveleer customer for Medicare Advantage enrollment and billing (Apr 2026; logo viewed on its site) but the source does not mention AI; English and Spanish searches found nothing else,2026-12-28
 41,Wellmark,5.1,None found,0,"Plain-language app search in development; 2026 CIO 100 award for internal AI use, no tool named",2026-12-28
 42,Blue Cross and Blue Shield of Louisiana,5.1,New rows found,1,Risk of Hospitalization model (production),2026-12-28
 43,Premera Blue Cross,5.1,Already in Lens,0,,2026-12-08
