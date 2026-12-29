@@ -1,0 +1,52 @@
+Rank,Payer,2025 direct premiums ($B),Result,New rows,Notes,Checked
+1,UnitedHealthcare,323.3,Already in Lens,0,,2026-12-08
+2,Centene,157.4,New rows found,1,Fraud detection and coding audits (production),2026-12-28
+3,Elevance Health,145.1,Already in Lens,0,,2026-12-08
+4,Kaiser Permanente,139.2,Already in Lens,0,Hospital-side rows only; health plan side not searched,2026-12-08
+5,Aetna (CVS Health),134.0,Already in Lens,0,,2026-12-08
+6,Humana,121.5,Already in Lens,0,,2026-12-08
+7,HCSC,87.2,Already in Lens,0,,2026-12-08
+8,Molina Healthcare,41.0,New rows found,1,Old maternal health model only (2023); nothing on AI in the Q3 2026 earnings call,2026-12-28
+9,Independence Blue Cross,33.1,Already in Lens,0,,2026-12-08
+10,Cigna Healthcare,31.6,Already in Lens,0,,2026-12-08
+11,Florida Blue (GuideWell),30.8,Already in Lens,0,,2026-12-08
+12,Blue Shield of California,26.4,Already in Lens,0,,2026-12-08
+13,Highmark,24.7,Already in Lens,0,,2026-12-08
+14,Blue Cross Blue Shield of Michigan,22.2,Already in Lens,0,,2026-12-08
+15,Horizon BCBS of New Jersey,19.4,Already in Lens,0,,2026-12-08
+16,UPMC Health Plan,17.5,New rows found,2,Virtual assistant chatbot (production); Predictive models (production),2026-12-28
+17,CareSource,14.8,New rows found,2,CareSource GPT (production); Home visit summaries (pilot),2026-12-28
+18,L.A. Care Health Plan,14.6,New rows found,2,Claims error detection (announced); Grievance intake assistant (announced),2026-12-28
+19,Blue Cross NC,14.6,Already in Lens,0,,2026-12-08
+20,CareFirst BlueCross BlueShield,12.4,New rows found,1,Inbound correspondence handling (production),2026-12-28
+21,Oscar Health,11.4,Already in Lens,0,,2026-12-08
+22,BlueCross BlueShield of Tennessee,11.0,Excluded,0,Left out on purpose,
+23,Blue Cross Blue Shield of Massachusetts,10.5,Already in Lens,0,,2026-12-08
+24,Blue Cross and Blue Shield of Minnesota,10.3,Already in Lens,0,,2026-12-08
+25,Healthfirst (New York),9.5,New rows found,1,ClosedLoop (production),2026-12-28
+26,Inland Empire Health Plan,9.3,New rows found,1,"Also an Ushur customer (1.5M members texted, but the story describes automation, not AI). Oct 2026 board packet proposes a Datycs chart review contract; approval not confirmed",2026-12-28
+27,Point32Health,9.0,None found,0,League's AI-driven member app announced for early 2027; no assistant described,2026-12-28
+28,BCBS Alabama,9.0,None found,0,Said in 2025 that it does not use AI for final prior authorization decisions and hopes to adopt it for faster approvals; no tool named,2026-12-28
+29,Regence (Cambia),8.2,Already in Lens,0,,2026-12-08
+30,Priority Health (Corewell),8.0,New rows found,1,Also offered Abridge visit transcripts to Medicare Advantage members in 2022; left out because no use case fits,2026-12-28
+31,Excellus BCBS (Lifetime Healthcare),7.6,New rows found,1,Genesys Cloud call summarization (production),2026-12-28
+32,Sentara Health Plans,7.3,New rows found,1,Cardinal Analytx (announced),2026-12-28
+33,Medica,7.3,None found,0,Hiring AI engineers (2026); no tool named,2026-12-28
+34,BCBS South Carolina,7.3,New rows found,1,Cohere Health (production),2026-12-28
+35,Partnership HealthPlan of California,6.7,None found,0,Nothing found after vendor pages and name searches,2026-12-28
+36,WellSense Health Plan (Boston Medical Center),5.9,New rows found,1,Says it has 175 AI and automation solutions in production (Dec 2026) but names none; the row is from 2021,2026-12-28
+37,SCAN Health Plan,5.7,New rows found,2,Cresta (production); Member history retrieval (production),2026-12-28
+38,EmblemHealth,5.7,New rows found,1,Rachel (production),2026-12-28
+39,Select Health (Intermountain),5.3,New rows found,1,Listed by NAIC as IHC Inc; matched to Select Health by inference,2026-12-28
+40,"MCS (Medical Card System, Puerto Rico)",5.2,None found,0,Nothing found in English or Spanish searches,2026-12-28
+41,Wellmark,5.1,None found,0,"Plain-language app search in development; 2026 CIO 100 award for internal AI use, no tool named",2026-12-28
+42,Blue Cross and Blue Shield of Louisiana,5.1,New rows found,1,Risk of Hospitalization model (production),2026-12-28
+43,Premera Blue Cross,5.1,Already in Lens,0,,2026-12-08
+44,CalOptima Health,5.0,None found,0,Logo on Ushur's customer page; no source says what CalOptima uses it for,2026-12-28
+45,Hawaii Medical Service Association,4.8,New rows found,1,Stellarus platform (announced),2026-12-28
+46,Medical Mutual of Ohio,4.6,New rows found,2,Stephanie (scaled); Cohere Health (with Rhyme) (announced),2026-12-28
+47,Presbyterian Health Plan,4.6,New rows found,1,Only a clinic pilot at the parent system; nothing plan-specific,2026-12-28
+48,MVP Health Care,4.6,New rows found,1,auto-MATE (production),2026-12-28
+49,HealthPartners,4.4,New rows found,3,Ambient scribe: clinicians (production); PA workflow support (production); Agent assist (pilot),2026-12-28
+50,PacificSource,4.2,None found,0,Nothing found after vendor pages and name searches,2026-12-28
+51,BCBS Arizona,3.6,None found,0,"UiPath automation customer, but sources do not say it uses AI there; AI policy page is generic",2026-12-28

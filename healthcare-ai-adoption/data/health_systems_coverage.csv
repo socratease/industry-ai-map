@@ -1,0 +1,55 @@
+Rank,Health system,Annual revenue ($B),Result,New rows,Notes,Checked
+1,Kaiser Permanente,127.7,Already in Lens,0,,2026-12-28
+2,HCA Healthcare,75.6,New rows found,3,Ambient Clinical Documentation (rolling out); Nurse handoff tool (pilot); ChatGPT for Healthcare (rolling out),2026-12-28
+3,CommonSpirit Health,40.1,New rows found,1,Abridge (rolling out),2026-12-28
+4,Advocate Health,38.9,New rows found,3,Dragon Copilot (scaled); Chart and discharge summaries (production); aiOS (rolling out),2026-12-28
+5,UPMC,33.6,Already in Lens,0,,2026-12-28
+6,Providence,29.5,New rows found,3,Dragon Copilot (production); Epic-embedded AI drafts (14 workflows) (production); Provaria (production),2026-12-28
+7,University of California Health,25.9,New rows found,3,Ambient scribe: clinicians (production); AI phone agents (UC San Diego) (pilot); ChatGPT in the health record (pilot),2026-12-28
+8,Trinity Health,25.4,New rows found,1,Ambient scribe: clinicians (rolling out),2026-12-28
+9,Ascension,25.3,New rows found,2,Suki Assistant (rolling out); Nurse handoff summaries (production),2026-12-28
+10,AdventHealth,23,Already in Lens,0,,2026-12-28
+11,Mass General Brigham,22.8,Already in Lens,0,,2026-12-28
+12,Northwell Health,22.6,New rows found,1,Abridge (rolling out),2026-12-28
+13,Mayo Clinic,21.5,Already in Lens,0,,2026-12-28
+14,Tenet Healthcare,21.3,New rows found,1,Commure Scribe (announced),2026-12-28
+15,University of Texas System,20.8,New rows found,2,Abridge (rolling out); Qualified Health (rolling out),2026-12-28
+16,Sutter Health,19.8,Already in Lens,0,,2026-12-28
+17,Intermountain Health,18.5,Already in Lens,0,,2026-12-28
+18,Cleveland Clinic,18.3,Already in Lens,0,,2026-12-28
+19,Corewell Health,17.6,New rows found,1,Abridge (rolling out),2026-12-28
+20,Universal Health Services,17.4,New rows found,1,Post-discharge call agents (production),2026-12-28
+21,Baylor Scott & White Health,17.3,New rows found,2,Ambient Listening (pilot); ChatGPT for Healthcare (rolling out),2026-12-28
+22,Banner Health,16,New rows found,1,BannerWise (scaled),2026-12-28
+23,NYC Health + Hospitals,15.9,New rows found,1,Portal message drafts and chart summaries (production),2026-12-28
+24,Jefferson Health,15.8,New rows found,3,Abridge (scaled); Ambient scribe: nursing (pilot); Qualified Health (announced),2026-12-28
+25,NYU Langone Health,15.4,New rows found,2,Abridge (announced); Private GPT-4 message drafts (pilot),2026-12-28
+26,Sentara Health,14.2,New rows found,1,Discharge summary model (production),2026-12-28
+27,Bon Secours Mercy Health,14,New rows found,1,Catherine (production),2026-12-28
+28,Henry Ford Health,13.1,New rows found,1,RapidAI stroke imaging (production),2026-12-28
+29,Mount Sinai Health System,12.8,Already in Lens,0,,2026-12-28
+30,SSM Health,12.7,New rows found,1,Nuance DAX (production),2026-12-28
+31,Community Health Systems,12.5,New rows found,1,Conversational AI call bot (scaled),2026-12-28
+32,BJC Health System,12.1,New rows found,1,Abridge (rolling out),2026-12-28
+33,Novant Health,11.9,New rows found,1,Doximity Ask (announced),2026-12-28
+34,Sanford Health,11.7,New rows found,2,Ambient scribe: clinicians (rolling out); Outbound patient outreach agent (production),2026-12-28
+35,RWJBarnabas Health,11,New rows found,1,Ambient scribe: clinicians (pilot),2026-12-28
+36,Northwestern Medicine,10.6,New rows found,2,DAX Copilot (announced); Radiology report drafting (production),2026-12-28
+37,Mercy,10.2,New rows found,3,DAX Copilot (Dragon Copilot) (production); Dragon Copilot for nurses (rolling out); Qualified Health (announced),2026-12-28
+38,Orlando Health,9.9,New rows found,1,DAX Copilot (production),2026-12-28
+39,Hackensack Meridian Health,9.76,New rows found,1,Clinical note summarization agent (production),2026-12-28
+40,CHRISTUS Health,9.7,New rows found,2,Abridge (production); Abridge nursing documentation (pilot),2026-12-28
+41,Beth Israel Lahey Health,9.7,New rows found,1,Heidi (rolling out),2026-12-28
+42,Johns Hopkins Medicine,9.6,Already in Lens,0,,2026-12-28
+43,Indiana University Health,9.5,New rows found,1,Two scribes tested side by side (pilot),2026-12-28
+44,Stanford Health Care,9.5,Already in Lens,0,,2026-12-28
+45,HealthPartners,9.3,New rows found,3,Ambient scribe: clinicians (production); PA workflow support (production); Agent assist (pilot),2026-12-28
+46,MedStar Health,9,New rows found,1,Suki Assistant (rolling out),2026-12-28
+47,Montefiore,8.8,New rows found,1,DAX Copilot (rolling out),2026-12-28
+48,Piedmont Healthcare,8.8,New rows found,1,Ambient scribe: clinicians (production),2026-12-28
+49,Fairview Health Services,8.8,New rows found,1,Nabla (scaled),2026-12-28
+50,University of Michigan Health,8.7,New rows found,1,DAX Copilot (production),2026-12-28
+not ranked,Penn Medicine,13.6,New rows found,2,Left out of the Becker's list; FY2026 revenue would place it about 28th. Chart Hero (pilot); Ambient scribe: clinicians (pilot),2026-12-28
+not ranked,NewYork-Presbyterian,,New rows found,1,Left out of the Becker's list; Q3 2026 revenue of $3.1B suggests about $12B a year. OpenEvidence (announced),2026-12-28
+not ranked,Ochsner Health,,Already in Lens,1,"Left out of the Becker's list; $4.3B in the first half of 2026, just below the top 50. DeepScribe (rolling out)",2026-12-28
+not ranked,Memorial Hermann Health System,,New rows found,1,Left out of the Becker's list; revenue not confirmed. Ambience (rolling out),2026-12-28
